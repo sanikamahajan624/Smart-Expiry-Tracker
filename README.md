@@ -45,6 +45,10 @@ Smart Expiry Tracker is a Python-based Inventory and Expiry Management System de
 
 Personal MCA Project
 
+## 📸 Dashboard Preview
+
+![Smart Expiry Tracker Dashboard](dashboard.png)
+
 ## 👩‍💻 Developer
 
 Sanika Mahajan
